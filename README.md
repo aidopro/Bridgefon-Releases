@@ -1,4 +1,4 @@
-# PhonePane
+# Bridgefon
 
 [한국어](README.ko.md)
 
@@ -8,7 +8,7 @@
 
 The iPhone screens in the picture are drawn examples.
 
-> No download is available here yet. New versions will appear under [Releases](https://github.com/aidopro/PhonePane-Releases/releases).
+> No download is available here yet. New versions will appear under [Releases](https://github.com/aidopro/Bridgefon-Releases/releases).
 
 ## What it does
 
@@ -35,18 +35,18 @@ Everything works for the first 7 days. After that you need a product key.
 - A cable that carries data, at least for the first connection
 - The free **Apple Devices** app from the Microsoft Store
 
-PhonePane was tried with only one real iPhone so far. The setup file has no Windows signature, so Windows can warn you.
+Bridgefon was tried with only one real iPhone so far. The setup file has no Windows signature, so Windows can warn you.
 
 ## Privacy
 
-PhonePane sends no usage statistics. The iPhone screen leaves your PC only while an AI works on a task you gave it, and goes to the company of that AI.
+Bridgefon sends no usage statistics. The iPhone screen leaves your PC only while an AI works on a task you gave it, and goes to the company of that AI.
 
 ## Help
 
-[Report a problem](https://github.com/aidopro/PhonePane-Releases/issues). Issues are public, so leave out pictures of your screen, names and numbers. Report security problems [privately](https://github.com/aidopro/PhonePane-Releases/security/advisories/new).
+[Report a problem](https://github.com/aidopro/Bridgefon-Releases/issues). Issues are public, so leave out pictures of your screen, names and numbers. Report security problems [privately](https://github.com/aidopro/Bridgefon-Releases/security/advisories/new).
 
 ## License
 
 [GPL-3.0-or-later](LICENSE), without any warranty. The source code of each version is published next to its setup file. Origin and third-party licenses are listed in the app under **⋯ › About and license**.
 
-PhonePane is not connected with Apple. iPhone is a trademark of Apple Inc.
+Bridgefon is not connected with Apple. iPhone is a trademark of Apple Inc.

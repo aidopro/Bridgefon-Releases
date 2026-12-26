@@ -1,4 +1,4 @@
-# PhonePane
+# Bridgefon
 
 [English](README.md)
 
@@ -8,7 +8,7 @@
 
 그림 속 iPhone 화면은 그려 넣은 예시입니다.
 
-> 아직 여기서 내려받을 수 없습니다. 새 버전은 [Releases](https://github.com/aidopro/PhonePane-Releases/releases)에 올라옵니다.
+> 아직 여기서 내려받을 수 없습니다. 새 버전은 [Releases](https://github.com/aidopro/Bridgefon-Releases/releases)에 올라옵니다.
 
 ## 할 수 있는 일
 
@@ -43,7 +43,7 @@
 
 ## 도움말
 
-[문제 알리기](https://github.com/aidopro/PhonePane-Releases/issues). 이슈는 공개되니 화면 사진, 이름, 번호는 빼 주세요. 보안 문제는 [비공개로](https://github.com/aidopro/PhonePane-Releases/security/advisories/new) 알려 주세요.
+[문제 알리기](https://github.com/aidopro/Bridgefon-Releases/issues). 이슈는 공개되니 화면 사진, 이름, 번호는 빼 주세요. 보안 문제는 [비공개로](https://github.com/aidopro/Bridgefon-Releases/security/advisories/new) 알려 주세요.
 
 ## 라이선스
 

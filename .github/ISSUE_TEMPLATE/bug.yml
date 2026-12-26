@@ -5,15 +5,15 @@ body:
   - type: markdown
     attributes:
       value: |
-        This issue is public. Leave out personal screenshots, device names, IP addresses and pairing files. Report vulnerabilities [privately](https://github.com/aidopro/PhonePane-Releases/security/advisories/new) instead.
+        This issue is public. Leave out personal screenshots, device names, IP addresses and pairing files. Report vulnerabilities [privately](https://github.com/aidopro/Bridgefon-Releases/security/advisories/new) instead.
 
-        이 이슈는 공개됩니다. 개인 화면, 기기 이름, IP 주소, 페어링 파일은 올리지 마세요. 보안 문제는 [비공개로 제보](https://github.com/aidopro/PhonePane-Releases/security/advisories/new)해 주세요.
+        이 이슈는 공개됩니다. 개인 화면, 기기 이름, IP 주소, 페어링 파일은 올리지 마세요. 보안 문제는 [비공개로 제보](https://github.com/aidopro/Bridgefon-Releases/security/advisories/new)해 주세요.
   - type: input
     id: versions
     attributes:
       label: "App, Windows and iOS versions · 버전"
       description: "Open ⋯ → About and license to see the app version. Leave out any you don't know. 앱 버전은 ⋯ → 정보와 라이선스에 있습니다. 모르는 항목은 비워 두세요."
-      placeholder: "PhonePane 1.0.0, Windows 11, iOS 27"
+      placeholder: "Bridgefon 1.2.1, Windows 11, iOS 27"
     validations:
       required: true
   - type: dropdown
