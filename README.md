@@ -15,7 +15,7 @@ The iPhone screens in the picture are drawn examples.
 - **Screen and sound.** Your iPhone in a window on the PC, over a cable or Wi-Fi.
 - **Control.** Tap and swipe with the mouse, type with the PC keyboard, and copy and paste between the two.
 - **Capture and record.** Pictures (PNG) and videos (MP4, without sound), saved in a folder you choose.
-- **Ask an AI.** Write a task such as "Set an alarm for 7 AM tomorrow" and the AI taps for you. Use your own Claude Code or Codex, or connect another AI that can read pictures with your own API key.
+- **Ask an AI.** Write a task such as "Set an alarm for 7 AM tomorrow" and the AI taps for you. It works with your own Claude Code or Codex.
 - **Seven languages.** English, Korean, Japanese, Simplified Chinese, Spanish, German and French. The setup window is in English and Korean.
 
 ## Editions

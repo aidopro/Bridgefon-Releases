@@ -13,7 +13,7 @@ body:
     attributes:
       label: "App, Windows and iOS versions · 버전"
       description: "Open ⋯ → About and license to see the app version. Leave out any you don't know. 앱 버전은 ⋯ → 정보와 라이선스에 있습니다. 모르는 항목은 비워 두세요."
-      placeholder: "Bridgefon 1.2.1, Windows 11, iOS 27"
+      placeholder: "Bridgefon 1.2.2, Windows 11, iOS 27"
     validations:
       required: true
   - type: dropdown
