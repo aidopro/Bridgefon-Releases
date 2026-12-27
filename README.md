@@ -2,31 +2,31 @@
 
 [한국어](README.ko.md)
 
-**See and control your iPhone on a Windows PC.** Over a cable or Wi-Fi, with the mouse and keyboard, or by asking an AI.
+**See and control your iPhone on a Windows PC.** Over a cable or Wi-Fi, with the mouse and keyboard, or by connecting your own AI.
 
-![The connect page, a recording, and the AI at work](images/overview.en.png)
+![The connect page, a recording, and a connected AI](images/overview.en.png)
 
 The iPhone screens in the picture are drawn examples.
 
-> No download is available here yet. New versions will appear under [Releases](https://github.com/aidopro/Bridgefon-Releases/releases).
+**[Download Bridgefon 1.3.0](https://github.com/aidopro/Bridgefon-Releases/releases/download/v1.3.0/Bridgefon-1.3.0-Setup-x64.exe)** (12 MB, Windows 11 x64) · [Website and prices](https://bridgefon.com) · [All versions](https://github.com/aidopro/Bridgefon-Releases/releases)
 
 ## What it does
 
 - **Screen and sound.** Your iPhone in a window on the PC, over a cable or Wi-Fi.
 - **Control.** Tap and swipe with the mouse, type with the PC keyboard, and copy and paste between the two.
 - **Capture and record.** Pictures (PNG) and videos (MP4, without sound), saved in a folder you choose.
-- **Ask an AI.** Write a task such as "Set an alarm for 7 AM tomorrow" and the AI taps for you. It works with your own Claude Code or Codex.
+- **Connect your own AI.** Give Claude Code or Codex on your PC a task such as "Set an alarm for 7 AM tomorrow" and it taps for you, after you allow it. The AI program and its subscription are not included.
 - **Seven languages.** English, Korean, Japanese, Simplified Chinese, Spanish, German and French. The setup window is in English and Korean.
 
 ## Editions
 
-| Edition | What it can do |
-| --- | --- |
-| View | Screen, sound, captures and recordings |
-| Control | View, plus mouse and keyboard control, copy and paste |
-| AI | Control, plus asking an AI |
+| Edition | Price | What it can do |
+| --- | --- | --- |
+| Free | $0 | Viewing the iPhone screen, and a five-minute trial of everything except sound once a day |
+| Standard | $19 once | Free, plus mouse and keyboard control, copy and paste, captures |
+| Pro | $39 once | Standard, plus the iPhone's sound, recordings and connecting an AI |
 
-Everything works for the first 7 days. After that you need a product key.
+Standard and Pro need a product key. You pay once, and updates are included for a year. Buying opens soon on [bridgefon.com](https://bridgefon.com).
 
 ## What you need
 
@@ -35,11 +35,11 @@ Everything works for the first 7 days. After that you need a product key.
 - A cable that carries data, at least for the first connection
 - The free **Apple Devices** app from the Microsoft Store
 
-Bridgefon was tried with only one real iPhone so far. The setup file has no Windows signature, so Windows can warn you.
+Bridgefon was tried with only one real iPhone so far. The setup file has no Windows signature, so Windows can warn you. Setup downloads about 161 MB of required files.
 
 ## Privacy
 
-Bridgefon sends no usage statistics. The iPhone screen leaves your PC only while an AI works on a task you gave it, and goes to the company of that AI.
+Bridgefon sends no usage statistics. Bridgefon itself runs no AI. An AI program that you connect and allow reads the iPhone screen and sends it to its company.
 
 ## Help
 
