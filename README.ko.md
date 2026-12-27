@@ -8,7 +8,7 @@
 
 그림 속 iPhone 화면은 그려 넣은 예시입니다.
 
-**[Bridgefon 1.3.0 내려받기](https://bridgefon.com/download/Bridgefon-1.3.0-Setup-x64.exe)** (12 MB, Windows 11 x64) · [홈페이지와 가격](https://bridgefon.com) · [모든 버전](https://github.com/aidopro/Bridgefon-Releases/releases)
+**[Bridgefon 1.3.2 내려받기](https://bridgefon.com/download/Bridgefon-1.3.2-Setup-x64.exe)** (12 MB, Windows 11 x64) · [홈페이지와 가격](https://bridgefon.com) · [모든 버전](https://github.com/aidopro/Bridgefon-Releases/releases)
 
 ## 할 수 있는 일
 
