@@ -8,7 +8,7 @@
 
 The iPhone screens in the picture are drawn examples.
 
-**[Download Bridgefon 1.3.2](https://bridgefon.com/download/Bridgefon-1.3.2-Setup-x64.exe)** (12 MB, Windows 11 x64) · [Website and prices](https://bridgefon.com) · [All versions](https://github.com/aidopro/Bridgefon-Releases/releases)
+**[Download Bridgefon 1.3.3](https://bridgefon.com/download/Bridgefon-1.3.3-Setup-x64.exe)** (12 MB, Windows 11 x64) · [Website and prices](https://bridgefon.com) · [All versions](https://github.com/aidopro/Bridgefon-Releases/releases)
 
 ## What it does
 
