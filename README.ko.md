@@ -8,7 +8,7 @@
 
 그림 속 iPhone 화면은 그려 넣은 예시입니다.
 
-**[Bridgefon 1.3.0 내려받기](https://github.com/aidopro/Bridgefon-Releases/releases/download/v1.3.0/Bridgefon-1.3.0-Setup-x64.exe)** (12 MB, Windows 11 x64) · [홈페이지와 가격](https://bridgefon.com) · [모든 버전](https://github.com/aidopro/Bridgefon-Releases/releases)
+**[Bridgefon 1.3.0 내려받기](https://bridgefon.com/download/Bridgefon-1.3.0-Setup-x64.exe)** (12 MB, Windows 11 x64) · [홈페이지와 가격](https://bridgefon.com) · [모든 버전](https://github.com/aidopro/Bridgefon-Releases/releases)
 
 ## 할 수 있는 일
 
@@ -26,7 +26,7 @@
 | 일반 | $19 (한 번) | 무료 + 마우스와 키보드로 조작, 복사와 붙여넣기, 캡처 |
 | 프로 | $39 (한 번) | 일반 + iPhone 소리, 녹화, AI 연결 |
 
-일반과 프로에는 제품 키가 필요합니다. 한 번만 결제하고, 업데이트는 1년 동안 받습니다. 판매는 곧 [bridgefon.com](https://bridgefon.com)에서 시작합니다.
+일반과 프로에는 제품 키가 필요합니다. 한 번만 결제하고, 업데이트는 1년 동안 받습니다. [bridgefon.com](https://bridgefon.com/#prices)에서 살 수 있습니다.
 
 ## 필요한 것
 

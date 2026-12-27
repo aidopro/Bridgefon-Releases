@@ -8,7 +8,7 @@
 
 The iPhone screens in the picture are drawn examples.
 
-**[Download Bridgefon 1.3.0](https://github.com/aidopro/Bridgefon-Releases/releases/download/v1.3.0/Bridgefon-1.3.0-Setup-x64.exe)** (12 MB, Windows 11 x64) · [Website and prices](https://bridgefon.com) · [All versions](https://github.com/aidopro/Bridgefon-Releases/releases)
+**[Download Bridgefon 1.3.0](https://bridgefon.com/download/Bridgefon-1.3.0-Setup-x64.exe)** (12 MB, Windows 11 x64) · [Website and prices](https://bridgefon.com) · [All versions](https://github.com/aidopro/Bridgefon-Releases/releases)
 
 ## What it does
 
@@ -26,7 +26,7 @@ The iPhone screens in the picture are drawn examples.
 | Standard | $19 once | Free, plus mouse and keyboard control, copy and paste, captures |
 | Pro | $39 once | Standard, plus the iPhone's sound, recordings and connecting an AI |
 
-Standard and Pro need a product key. You pay once, and updates are included for a year. Buying opens soon on [bridgefon.com](https://bridgefon.com).
+Standard and Pro need a product key. You pay once, and updates are included for a year. Buy them on [bridgefon.com](https://bridgefon.com/#prices).
 
 ## What you need
 
